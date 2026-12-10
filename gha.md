@@ -17,7 +17,7 @@
 [デプロイメントと環境 \- GitHubドキュメント](https://docs.github.com/ja/actions/reference/workflows-and-actions/deployments-and-environments#deployment-branches-and-tags)
 
 - pwn request
-  - pull_request_targetだとGITHUB_REFがbase branchであるため、base branchに設定してある environmentの情報を参照できる
+  - pull_request_targetだとGITHUB_REFがdefault branchであるため、default branchに設定してある environmentの情報を参照できる。他にもOIDC roleのassumeやGITHUB_TOKENの権限取得な取得などができてしまう。
 
 ## 参考
 
