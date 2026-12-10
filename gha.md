@@ -10,6 +10,7 @@
 - 両方のruleを利用してcontents: write のリスクを軽減することが可能
 
 
+## 参考
 
 - [相次ぐGitHub Actions 侵害から学ぶ、初期アクセス手法と開発者が知っておきたい対策 \- GMO Flatt Security Blog](https://blog.flatt.tech/entry/2026-github-actions-security-part1)
 - [GitHub Actions 認証情報ごとのリスクから読み解く、権限昇格パターンとその対策 \- GMO Flatt Security Blog](https://blog.flatt.tech/entry/2026-github-actions-security-part2)
