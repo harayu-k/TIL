@@ -4,11 +4,14 @@
 - secretsは完全一致した場合のみmaskされる。そのため、base64で暗号化したりするとsecretsの値をログに出せたり、外部に値を送信できたりする。送信先のでのデコードは必須。
 - jsonをそのまま保存した場合は、secretsがそのままログに出力される
   - https://kangetsu121.work/2023/01/do-not-register-structured-secret/
+
 ## environemt, ruleset
 - rulesetを利用することで作成ブランチの制限 + 直接push禁止などすることができる
 - environmentで特定のブランチだけsecretsを参照するように調整できる。**トークン発行前のゲートとして機能させることができる**
 - 両方のruleを利用してcontents: write のリスクを軽減することが可能
-
+  - prdのenvironmentは基本mainブランチでしか実行しないと思うのでbranch制限した方が良さそう
+  - stgはrelase branch以外も使うことがあるので絞るのは難しそう 
+- そもそもrepository, orgnization secretsはどのブランチからでも参照できてしまうため、参照権限を絞りたい場合はenvironment secretsを使う必要あり
 
 ## 参考
 
