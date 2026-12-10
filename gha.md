@@ -18,6 +18,7 @@
 
 - pwn request
   - pull_request_targetだとGITHUB_REFがdefault branchであるため、default branchに設定してある environmentの情報を参照できる。他にもOIDC roleのassumeやGITHUB_TOKENの権限取得な取得などができてしまう。
+  - https://docs.github.com/ja/actions/reference/security/securely-using-pull_request_target
 
 ## 参考
 
