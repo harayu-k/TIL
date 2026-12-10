@@ -13,6 +13,12 @@
   - stgはrelase branch以外も使うことがあるので絞るのは難しそう 
 - そもそもrepository, orgnization secretsはどのブランチからでも参照できてしまうため、参照権限を絞りたい場合はenvironment secretsを使う必要あり
 
+>展開ブランチまたはタグルールは、ワークフロー実行の GITHUB_REF と照合されます。
+[デプロイメントと環境 \- GitHubドキュメント](https://docs.github.com/ja/actions/reference/workflows-and-actions/deployments-and-environments#deployment-branches-and-tags)
+
+- pwn request
+  - pull_request_targetだとGITHUB_REFがbase branchであるため、base branchに設定してある environmentの情報を参照できる
+
 ## 参考
 
 - [相次ぐGitHub Actions 侵害から学ぶ、初期アクセス手法と開発者が知っておきたい対策 \- GMO Flatt Security Blog](https://blog.flatt.tech/entry/2026-github-actions-security-part1)
